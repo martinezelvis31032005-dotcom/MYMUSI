@@ -1,2 +1,0 @@
-# MYMUSI
-cvcvcv
